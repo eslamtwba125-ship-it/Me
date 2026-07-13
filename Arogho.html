@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إسلام عبد التواب</title>
+    <style>
+        /* استدعاء خطوط Google الفاخرة والأولى عالمياً في التصميم الحديث */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Tajawal:wght@500;700;900&display=swap');
+
+        :root {
+            --primary-blue: #0056b3;
+            --accent-blue: #007bff;
+            --dark-black: #111111;
+            --light-white: #ffffff;
+            --gray-bg: #f8f9fa;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--light-white);
+            color: var(--dark-black);
+            line-height: 1.6;
+        }
+
+        /* حاوية الصورة الممتدة للأطراف بالكامل بنسبة 1:1 */
+        .hero {
+            background-color: var(--dark-black);
+            position: relative;
+            width: 100%;
+            aspect-ratio: 1 / 1; 
+            max-height: 70vh; 
+            overflow: hidden;
+            /* انحناء انسيابي ومموج ناعم جداً مائل لجهة اليسار */
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0 78%);
+        }
+
+        .hero-image-container {
+            width: 100%;
+            height: 100%;
+        }
+
+        .hero-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 15%; /* لضبط تركيز الكاميرا على الوجه والبدلة */
+            display: block;
+        }
+
+        /* الاسم دايركت على الصورة بشكل فخم */
+        .hero-name {
+            position: absolute;
+            bottom: 26%;
+            right: 8%;
+            color: var(--light-white);
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.85);
+            z-index: 2;
+        }
+
+        .hero-name h1 {
+            font-size: 46px;
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+
+        /* قسم تفاصيل البيانات */
+        .content-section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .info-block {
+            margin-bottom: 45px;
+        }
+
+        .info-block h2 {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            border-bottom: 3px solid var(--accent-blue);
+            padding-bottom: 6px;
+            margin-bottom: 25px;
+            display: inline-block;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .info-item {
+            background-color: var(--gray-bg);
+            padding: 18px 22px;
+            border-radius: 12px;
+            border-right: 5px solid var(--dark-black);
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            transition: transform 0.2s;
+        }
+
+        .info-item:hover {
+            transform: translateY(-2px);
+        }
+
+        .info-item.blue-border {
+            border-right-color: var(--accent-blue);
+        }
+
+        .label {
+            font-weight: 700;
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .value {
+            font-size: 18px;
+            color: var(--dark-black);
+            font-weight: 500;
+        }
+
+        /* تطبيق الخط الإنجليزي على المعرفات والنصوص الأجنبية ليعطي جمالية أكبر */
+        .en-text {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+
+        .value a {
+            color: var(--accent-blue);
+            text-decoration: none;
+        }
+
+        /* التذييل الجمالي في أسفل الموقع */
+        footer {
+            background-color: var(--dark-black);
+            color: var(--light-white);
+            text-align: center;
+            padding: 30px;
+            font-size: 18px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-top: 50px;
+        }
+
+        /* تعديلات الشاشات الصغيرة للهواتف */
+        @media (max-width: 768px) {
+            .hero {
+                max-height: 55vh;
+                clip-path: polygon(0 0, 100% 0, 100% 100%, 0 85%);
+            }
+            .hero-name h1 {
+                font-size: 34px;
+                right: 5%;
+            }
+            footer {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- قسم الصورة ممتدة الأطراف بالكامل بنسبة 1:1 والانحناء الانسيابي المميز -->
+    <section class="hero">
+        <div class="hero-image-container">
+            <img src="https://i.postimg.cc/2SptzhzD/20260713-225312.jpg" alt="إسلام عبد التواب">
+        </div>
+        <div class="hero-name">
+            <h1>إسلام عبد التواب</h1>
+        </div>
+    </section>
+
+    <!-- قسم تفاصيل البيانات مباشرة -->
+    <main class="content-section">
+        
+        <!-- مجمع أرقام وحسابات التواصل -->
+        <div class="info-block">
+            <h2>وسائل التواصل</h2>
+            <div class="info-grid">
+                <div class="info-item blue-border">
+                    <span class="label">أرقام الهاتف</span>
+                    <span class="value en-text">01143585154 <br> 01005603716</span>
+                </div>
+                <div class="info-item blue-border">
+                    <span class="label">واتساب</span>
+                    <span class="value en-text">01143585154 <br> 01005603716</span>
+                </div>
+                <div class="info-item blue-border">
+                    <span class="label">تليجرام</span>
+                    <span class="value en-text">01143585154</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">فيسبوك</span>
+                    <span class="value en-text">Islam Islam Twba</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">إنستغرام</span>
+                    <span class="value en-text">ee_islam_xx</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">تيك توك</span>
+                    <span class="value en-text">is_2008x</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">البريد الإلكتروني</span>
+                    <span class="value en-text"><a href="mailto:eslamtwba125@gmail.com">eslamtwba125@gmail.com</a></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- مجمع المعلومات الشخصية الأخرى -->
+        <div class="info-block">
+            <h2>معلومات أخرى</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">العنوان</span>
+                    <span class="value">مركز الواسطى، محافظة بني سويف</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">العمر</span>
+                    <span class="value"><span class="en-text">18</span> سنة</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">تاريخ الميلاد</span>
+                    <span class="value en-text">1 / 6 / 2008</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">فصيلة الدم</span>
+                    <span class="value">؟؟؟</span>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- التذييل العبارة المخصصة أسفل الموقع -->
+    <footer>
+        <p>اخـــوڪ لـــوما بيـــحبك يـــسطۍ</p>
+    </footer>
+
+</body>
+</html>
